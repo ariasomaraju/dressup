@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fun animations for kids */
+.bounce-fun {
+  animation: bounce-fun 0.5s ease-in-out;
+}
+
+@keyframes bounce-fun {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.sparkle {
+  animation: sparkle 0.8s ease-in-out;
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: 1; transform: rotate(0deg); }
+  50% { opacity: 0.7; transform: rotate(10deg); }
+}
